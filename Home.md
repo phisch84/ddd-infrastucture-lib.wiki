@@ -1,0 +1,2 @@
+# The Domain Driven Design Infrastructure Layer Library
+This package provides boiler plate code for an architecture of services and models that enable Domain Driven Design and Test Driven Development. The big architectural idea is that all data that are written to a storage (including logging) are handled by services in the infrastructure layer. Therefore development of the Domain layer (containing the business logic) can start with a minimalistic storage logic (i.e. just mocks) and the underlying storage logic can be implemented as needed later.
